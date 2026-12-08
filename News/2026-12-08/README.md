@@ -22,22 +22,22 @@ Fresh security updates and threat intel highlights, distilled for a quick read �
 
 ## Analyst’s Pick
 
-### One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)
-_Source: SANS ISC Diary (Title Only) · 2026-12-07_
+### Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)
+_Source: SANS ISC Diary (Title Only) · 2026-12-08_
 
-**Why it’s worth your time:** If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.
+**Why it’s worth your time:** Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public.
 
-_Read more:_ https://isc.sans.edu/diary/rss/33582
+_Read more:_ https://isc.sans.edu/diary/rss/33588
 
 ## Fast Facts
 
-- Total items scanned: 46
+- Total items scanned: 63
 - Top Stories: 3 · Vulns: 4 · Research: 0
-- This Week’s Trend keywords: cisa, catalog, information, 26-04, agencies
+- This Week’s Trend keywords: windows, cisa, allows, attacker, catalog
 
 ## This Week’s Trend
 
-Across sources, the most repeated topics are **cisa, catalog, information, 26-04, agencies**.
+Across sources, the most repeated topics are **windows, cisa, allows, attacker, catalog**.
 
 ## Top Stories
 
@@ -64,33 +64,33 @@ _Read more:_ https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-a
 
 ## Vulns & Patches
 
-### CISA Adds One Known Exploited Vulnerability to Catalog
-_Source: CISA Current Activity · 2026-12-07_
+### Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)
+_Source: SANS ISC Diary (Title Only) · 2026-12-08_
 
-**Mini‑article:** CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors...
+**Mini‑article:** Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public.
 
-_Read more:_ https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
+_Read more:_ https://isc.sans.edu/diary/rss/33588
 
-### CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability
-_Source: Microsoft Security Update Guide (RSS) · 2026-12-07_
+### CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability
+_Source: Microsoft Security Update Guide (RSS) · 2026-12-08_
 
-**Mini‑article:** Information published.
+**Mini‑article:** Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.
 
-_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684
+_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696
 
-### CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability
-_Source: Microsoft Security Update Guide (RSS) · 2026-12-07_
+### CVE-2026-145697 Windows Storage Information Disclosure Vulnerability
+_Source: Microsoft Security Update Guide (RSS) · 2026-12-08_
 
-**Mini‑article:** Information published.
+**Mini‑article:** Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.
 
-_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517
+_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697
 
-### CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack
-_Source: Microsoft Security Update Guide (RSS) · 2026-12-07_
+### CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability
+_Source: Microsoft Security Update Guide (RSS) · 2026-12-08_
 
-**Mini‑article:** Information published.
+**Mini‑article:** Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.
 
-_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487
+_Read more:_ https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698
 
 ## Research & Exploits
 
