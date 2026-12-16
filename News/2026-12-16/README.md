@@ -31,7 +31,7 @@ _Read more:_ https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-marg
 
 ## Fast Facts
 
-- Total items scanned: 67
+- Total items scanned: 66
 - Top Stories: 3 · Vulns: 4 · Research: 0
 - This Week’s Trend keywords: chrome, chromium, google, microsoft, information
 
